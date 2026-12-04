@@ -1,0 +1,20 @@
+{
+  "name": "masnet",
+  "version": "1.7.0",
+  "description": "Compras públicas de Chile con Masnet: licitaciones de Mercado Público, bases y KIM, precios de mercado, órdenes de compra y pendientes, con su cuenta y sus permisos. Con su autorización, notas, recordatorios y marcas que se deshacen, y correos, decisiones y líneas de oferta que usted confirma en Masnet.",
+  "mcpServers": {
+    "masnet": {
+      "type": "http",
+      "url": "https://mcp.masnet.com/mcp",
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "masnet:read",
+          "masnet:write",
+          "masnet:admin"
+        ]
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
