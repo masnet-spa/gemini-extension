@@ -1,6 +1,6 @@
 {
   "name": "masnet",
-  "version": "1.8.0",
+  "version": "1.12.0",
   "description": "Compras públicas de Chile con Masnet: licitaciones de Mercado Público, bases y KIM, precios de mercado, órdenes de compra y pendientes, con su cuenta y sus permisos. Con su autorización, notas, recordatorios y marcas que se deshacen, y correos, decisiones y líneas de oferta que usted confirma en Masnet.",
   "mcpServers": {
     "masnet": {
